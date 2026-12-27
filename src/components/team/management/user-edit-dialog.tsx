@@ -355,9 +355,11 @@ export function UserEditDialog({
                               value={fn.value.toString()}
                               disabled={
                                 !!currentUser &&
-                                fn.value > currentUser.function.numberValue &&
-                                currentUser.function.value < 4 &&
-                                !allowEditForLowerFunction
+                                fn.value !== user.function.numberValue &&
+                                fn.value >
+                                  (allowEditForLowerFunction
+                                    ? 4
+                                    : currentUser.function.numberValue)
                               }
                             >
                               {user.organization === Organization.Female
