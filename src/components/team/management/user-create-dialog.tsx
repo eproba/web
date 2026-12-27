@@ -482,8 +482,7 @@ export function UserCreateDialog({
                                 value={fn.value.toString()}
                                 disabled={
                                   !!currentUser &&
-                                  fn.value > currentUser.function.numberValue &&
-                                  currentUser.function.value < 4
+                                  fn.value > currentUser.function.numberValue
                                 }
                               >
                                 {currentUser?.organization ===
